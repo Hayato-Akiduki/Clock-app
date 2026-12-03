@@ -11,4 +11,4 @@
 - JavaScript
 
 ## 公開サイト
-https://ユーザー名.github.io/clock-app/
+https://hayato-akiduki.github.io/Clock-app/
