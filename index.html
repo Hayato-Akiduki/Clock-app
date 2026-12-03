@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>CLOCK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="mode-menu">
+        <button data-mode="clock">時計</button> 
+        <button data-mode="timer">タイマー</button>
+        <button data-mode="stopwatch">ストップウォッチ</button>
+    </nav>
+
+    <section id="clock-screen">
+        <div id="clock">00:00:00</div>
+        <div id="date">0000年00月00日</div>
+    </section>
+
+    <section id="timer-screen" hidden>
+        <div id="timer">05:00</div>
+
+        <div id="timer-settings">
+            <label>
+                分
+                <input id ="timer-minutes" type="number"
+                       min="0" max="99" value="5">
+            </label>
+
+            <label>
+                秒
+                <input id ="timer-seconds" type="number"
+                       min="0" max="59" value="0">
+            </label>
+        </div>
+
+        <div id="timer-controls">
+            <button id ="timer-start">スタート</button>
+            <button id ="timer-stop">停止</button>
+            <button id ="timer-reset">リセット</button>
+        </div>
+    </section>
+
+    <section id="stopwatch-screen" hidden>
+        <div id="stopwatch">00:00.00</div>
+
+        <button id ="stopwatch-start">スタート</button>
+        <button id ="stopwatch-stop">停止</button>
+        <button id ="stopwatch-reset">リセット</button>
+    </section>
+
+    <button id ="fullscreen-btn" type="button" aria-label="全画面表示" title="全画面表示">
+        ⛶
+    </button>
+    <script src="script.js"></script>
+</body>
+</html>
+
+

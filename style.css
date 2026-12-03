@@ -1,0 +1,108 @@
+body{
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #fff;
+    color: #7fc3ff;
+
+    font-family: Arial, sans-serif;
+}
+
+#clock{
+    font-size: clamp(40px,15vw,300px);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+#date {
+    font-size: clamp(18px,2vw,32px);
+    margin-top: 10px;
+}
+
+#fullscreen-btn {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: none;
+    border: none;
+    padding: 0;
+
+    color: #6a757f;
+    font-size: 28px;
+
+    cursor: pointer;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+#mode-menu{
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    gap: 12px;
+}
+
+#mode-menu button{
+    padding: 10px 16px;
+    border:none;
+    background: none;
+    color: #4d9ee8;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#clock-screen,
+#timer-screen,
+#stopwatch-screen{
+    text-align: center;
+}
+
+#stopwatch {
+    font-size: clamp(40px, 15vw, 250px);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+#timer {
+    font-size: clamp(40px, 15vw, 250px);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+#timer-settings {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+#timer-settings input{
+    width: 70px;
+    padding: 8px;
+    font-size: 20px;
+    text-align: center;
+}
+
+#timer-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
